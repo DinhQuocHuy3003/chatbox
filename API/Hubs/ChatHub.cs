@@ -1,4 +1,5 @@
 ﻿using API.Entities;
+using API.Requests;
 using Microsoft.AspNetCore.SignalR;
 
 namespace API.Hubs
@@ -12,27 +13,25 @@ namespace API.Hubs
             _db = db;
         }
 
-        public async Task SendMessage(string userName, string message)
+        public async Task SendMessage(ChatPayload payload)
         {
             // 1️⃣ Lưu DB
             try
             {
-                var user = _db.Users.FirstOrDefault(x => x.UserName == userName);
+                var user = _db.Users.FirstOrDefault(x => x.UserName == payload.UserName);
                 
                 var chat = new Message
                 {
                     UserId = user.UserId,
-                    UserName = userName,
-                    Title = message,
+                    UserName = user.UserName,
+                    Title = payload.Text,
                 };
 
                 _db.Messages.Add(chat);
                 await _db.SaveChangesAsync();
 
                 await Clients.All.SendAsync(
-                    "ReceiveMessage",
-                    userName,
-                    message
+                    "ReceiveMessage", payload
                 );
             }
             catch (Exception ex)

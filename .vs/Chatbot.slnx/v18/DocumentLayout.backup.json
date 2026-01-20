@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\PRN222\\Chatbox\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\converters\\usernametoalignmentconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|solutionrelative:wpf\\converters\\usernametoalignmentconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|d:\\prn222\\chatbox\\api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|solutionrelative:api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\pages\\chatview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -13,6 +13,41 @@
     {
       "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\chatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|solutionrelative:wpf\\chatviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|d:\\prn222\\chatbox\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|d:\\prn222\\chatbox\\api\\requests\\chatpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|solutionrelative:api\\requests\\chatpayload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|d:\\prn222\\chatbox\\api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|solutionrelative:api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|d:\\prn222\\chatbox\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|solutionrelative:wpf\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|d:\\prn222\\chatbox\\api\\entities\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|API\\API.csproj|solutionrelative:api\\entities\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|solutionrelative:wpf\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\huy\\AppData\\Local\\SourceServer\\a38753f2cc9a4f4c8271ce1e537eb87ceb28e54655649e9571783a9158cf95cd\\WPF\\ChatViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\converters\\usernametoalignmentconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|solutionrelative:wpf\\converters\\usernametoalignmentconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\converters\\booltovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,14 +62,6 @@
       "RelativeMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|solutionrelative:wpf\\converters\\usernametobrushconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|solutionrelative:wpf\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|solutionrelative:wpf\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|d:\\prn222\\chatbox\\wpf\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{68245C1E-B56E-9570-FC88-BA8BDDA8077B}|WPF\\WPF.csproj|solutionrelative:wpf\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -46,7 +73,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 542,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -66,28 +93,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "UserNameToAlignmentConverter.cs",
-              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\Converters\\UserNameToAlignmentConverter.cs",
-              "RelativeDocumentMoniker": "WPF\\Converters\\UserNameToAlignmentConverter.cs",
-              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\Converters\\UserNameToAlignmentConverter.cs",
-              "RelativeToolTip": "WPF\\Converters\\UserNameToAlignmentConverter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAqAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "ChatViewModel.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\ChatViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\ChatViewModel.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\ChatViewModel.cs",
+              "RelativeToolTip": "WPF\\ChatViewModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBYAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T06:03:10.71Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BoolToVisibilityConverter.cs",
-              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\Converters\\BoolToVisibilityConverter.cs",
-              "RelativeDocumentMoniker": "WPF\\Converters\\BoolToVisibilityConverter.cs",
-              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\Converters\\BoolToVisibilityConverter.cs",
-              "RelativeToolTip": "WPF\\Converters\\BoolToVisibilityConverter.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T05:57:02.33Z",
+              "WhenOpened": "2026-01-15T20:21:18.255Z",
               "EditorCaption": ""
             },
             {
@@ -104,20 +118,135 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ChatViewModel.cs",
-              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\ChatViewModel.cs",
-              "RelativeDocumentMoniker": "WPF\\ChatViewModel.cs",
-              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\ChatViewModel.cs",
-              "RelativeToolTip": "WPF\\ChatViewModel.cs",
-              "ViewState": "AgIAAG8AAAAAmZmZmZkBwHoAAAASAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAEsAAACAZmZmZmYkwFMAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-15T20:21:18.255Z",
+              "WhenOpened": "2026-01-16T08:49:33.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Service.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\Service.cs",
+              "RelativeDocumentMoniker": "WPF\\Service.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\Service.cs",
+              "RelativeToolTip": "WPF\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:36:13.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAHYAAAAAzszMzMwswIUAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T16:46:20.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\API\\Entities\\Message.cs",
+              "RelativeDocumentMoniker": "API\\Entities\\Message.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\API\\Entities\\Message.cs",
+              "RelativeToolTip": "API\\Entities\\Message.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T07:23:04.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\API\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "API\\Hubs\\ChatHub.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\API\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "API\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:24:32.488Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "ChatPayload.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\API\\Requests\\ChatPayload.cs",
+              "RelativeDocumentMoniker": "API\\Requests\\ChatPayload.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\API\\Requests\\ChatPayload.cs",
+              "RelativeToolTip": "API\\Requests\\ChatPayload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T15:50:24.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "D:\\PRN222\\Chatbox\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-18T04:34:12.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\LoginViewModel.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\LoginViewModel.cs",
+              "RelativeToolTip": "WPF\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:36:08.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChatViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\huy\\AppData\\Local\\SourceServer\\a38753f2cc9a4f4c8271ce1e537eb87ceb28e54655649e9571783a9158cf95cd\\WPF\\ChatViewModel.cs",
+              "ToolTip": "C:\\Users\\huy\\AppData\\Local\\SourceServer\\a38753f2cc9a4f4c8271ce1e537eb87ceb28e54655649e9571783a9158cf95cd\\WPF\\ChatViewModel.cs",
+              "ViewState": "AgIAAPIAAAAAAAAAAAAuwA0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T07:27:30.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserNameToAlignmentConverter.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\Converters\\UserNameToAlignmentConverter.cs",
+              "RelativeDocumentMoniker": "WPF\\Converters\\UserNameToAlignmentConverter.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\Converters\\UserNameToAlignmentConverter.cs",
+              "RelativeToolTip": "WPF\\Converters\\UserNameToAlignmentConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T06:03:10.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "UserNameToVisibilityConverter.cs",
               "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\Converters\\UserNameToVisibilityConverter.cs",
               "RelativeDocumentMoniker": "WPF\\Converters\\UserNameToVisibilityConverter.cs",
@@ -125,12 +254,23 @@
               "RelativeToolTip": "WPF\\Converters\\UserNameToVisibilityConverter.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T06:13:05.984Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T06:13:05.984Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
+              "Title": "BoolToVisibilityConverter.cs",
+              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "WPF\\Converters\\BoolToVisibilityConverter.cs",
+              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\Converters\\BoolToVisibilityConverter.cs",
+              "RelativeToolTip": "WPF\\Converters\\BoolToVisibilityConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:57:02.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "UserNameToBrushConverter.cs",
               "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\Converters\\UserNameToBrushConverter.cs",
               "RelativeDocumentMoniker": "WPF\\Converters\\UserNameToBrushConverter.cs",
@@ -138,38 +278,11 @@
               "RelativeToolTip": "WPF\\Converters\\UserNameToBrushConverter.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAUwBMAAABEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T06:07:39.089Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-16T06:07:39.089Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Service.cs",
-              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\Service.cs",
-              "RelativeDocumentMoniker": "WPF\\Service.cs",
-              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\Service.cs",
-              "RelativeToolTip": "WPF\\Service.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T05:36:13.755Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "LoginViewModel.cs",
-              "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\LoginViewModel.cs",
-              "RelativeDocumentMoniker": "WPF\\LoginViewModel.cs",
-              "ToolTip": "D:\\PRN222\\Chatbox\\WPF\\LoginViewModel.cs",
-              "RelativeToolTip": "WPF\\LoginViewModel.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T05:36:08.861Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 15,
               "Title": "BaseViewModel.cs",
               "DocumentMoniker": "D:\\PRN222\\Chatbox\\WPF\\BaseViewModel.cs",
               "RelativeDocumentMoniker": "WPF\\BaseViewModel.cs",
@@ -177,8 +290,7 @@
               "RelativeToolTip": "WPF\\BaseViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-15T20:21:14.544Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-15T20:21:14.544Z"
             }
           ]
         }

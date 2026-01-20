@@ -1,4 +1,6 @@
-﻿using System.Windows.Controls;
+﻿using System.IO;
+using System.Windows.Controls;
+using System.Windows.Input;
 
 namespace WPF.Pages
 {
@@ -14,5 +16,19 @@ namespace WPF.Pages
             UserName = userName;
             DataContext = new ChatViewModel(userName);
         }
+
+        private void OpenFile(object sender, MouseButtonEventArgs e)
+        {
+            if (sender is TextBlock tb && File.Exists(tb.Text))
+            {
+                System.Diagnostics.Process.Start(
+                    new System.Diagnostics.ProcessStartInfo
+                    {
+                        FileName = tb.Text,
+                        UseShellExecute = true
+                    });
+            }
+        }
+
     }
 }

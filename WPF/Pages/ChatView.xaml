@@ -86,7 +86,29 @@
                                 </Border.Background>
                                 <TextBlock Text="{Binding Content}" TextWrapping="Wrap"/>
                             </Border>
-
+                            <!--File Message -->
+                            <Border Grid.Row="1"
+        Padding="8"
+        Margin="0,5,0,0"
+        Background="#EEE"
+        Visibility="{Binding IsFile, Converter={StaticResource BoolToVisibilityConverter}}">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="📎"
+                   FontSize="16"
+                   Margin="0,0,5,0"/>
+                                    <TextBlock Text="{Binding FileName}"
+                   Foreground="Blue"
+                   Cursor="Hand">
+                                        <TextBlock.InputBindings>
+                                            <MouseBinding MouseAction="LeftClick"
+                              Command="{Binding DataContext.OpenFileCommand,
+                                        RelativeSource={RelativeSource AncestorType=Page}}"
+                              CommandParameter="{Binding Content}"/>
+                                        </TextBlock.InputBindings>
+                                    </TextBlock>
+                                </StackPanel>
+                            </Border>
+                            
                             <!-- IMAGE MESSAGE -->
                             <Border Grid.Row="1"
                                     Margin="0,5,0,0"
@@ -103,6 +125,9 @@
                                        Stretch="Uniform"
                                        Cursor="Hand"/>
                             </Border>
+
+                            
+
                         </Grid>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
@@ -156,6 +181,10 @@
                         Orientation="Horizontal"
                         HorizontalAlignment="Right"
                         Margin="0,5,0,0">
+                <Button Content="📎 File"
+                        Width="80"
+                        Margin="0,0,10,0"
+                        Command="{Binding AddFileCommand}"/>
                 <Button Content="📎 Image"
                         Width="80"
                         Margin="0,0,10,0"

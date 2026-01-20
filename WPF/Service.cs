@@ -11,7 +11,7 @@ namespace WPF
         {
             var macAddress = DeviceHelper.GetMacAddress();
             var url =
-                    $"http://10.87.41.19:5000/api/User/login" +
+                    $"http://192.168.0.2:5000/api/User/login" +
                     $"?mac={Uri.EscapeDataString(macAddress)}" +
                     $"&userName={Uri.EscapeDataString(userName)}";
             using var client = new HttpClient();

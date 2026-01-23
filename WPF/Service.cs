@@ -1,6 +1,4 @@
 ﻿using System.Net.Http;
-using System.Net.Http.Json;
-using System.Security.Cryptography;
 using System.Text.Json;
 
 namespace WPF
@@ -11,7 +9,7 @@ namespace WPF
         {
             var macAddress = DeviceHelper.GetMacAddress();
             var url =
-                    $"http://192.168.0.2:5000/api/User/login" +
+                    $"http://172.18.192.1:5000/api/User/login" +
                     $"?mac={Uri.EscapeDataString(macAddress)}" +
                     $"&userName={Uri.EscapeDataString(userName)}";
             using var client = new HttpClient();

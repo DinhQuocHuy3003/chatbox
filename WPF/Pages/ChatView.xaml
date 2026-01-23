@@ -73,7 +73,7 @@
                                 <Border.HorizontalAlignment>
                                     <MultiBinding Converter="{StaticResource UserAlignConverter}">
                                         <Binding Path="UserName"/>
-                                        <Binding Path="DataContext.CurrentUserName"
+                                        <Binding Path="UserName"
                                                  RelativeSource="{RelativeSource AncestorType=Page}"/>
                                     </MultiBinding>
                                 </Border.HorizontalAlignment>

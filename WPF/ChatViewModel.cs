@@ -113,7 +113,7 @@ public class ChatViewModel : INotifyPropertyChanged
         };
 
         var response = await http.PostAsync(
-            $"http://192.168.0.2:5000/api/User/upload?userName={UserName}",
+            $"http://172.18.192.1:5000/api/User/upload?userName={UserName}",
             content
         );
 
@@ -153,7 +153,7 @@ public class ChatViewModel : INotifyPropertyChanged
         form.Add(fileContent, "file", System.IO.Path.GetFileName(dlg.FileName));
 
         var res = await client.PostAsync(
-            "http://192.168.0.2:5000/api/User/image",
+            "http://172.18.192.1:5000/api/User/image",
             form
         );
         res.EnsureSuccessStatusCode();
@@ -278,7 +278,7 @@ public class ChatViewModel : INotifyPropertyChanged
         try
         {
             _connection = new HubConnectionBuilder()
-                .WithUrl("http://192.168.0.2:5000/chat", options =>
+                .WithUrl("http://172.18.192.1:5000/chat", options =>
                 {
                     options.Transports =
                         HttpTransportType.LongPolling;
